@@ -1,0 +1,6 @@
+{
+  "name": "Creator",
+  "description": "A powerful content generation platform for blog posts, social media, and SEO optimization with a modern 3D interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
